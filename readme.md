@@ -7,7 +7,7 @@ A thoughtfully curated collection of exceptional libraries, projects, tutorials,
 Our repository is **automatically updated** with the latest **Quantum Computing-related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Quantum Computing-related.
 
 ## Last Updated
-November 30, 2026 at 06:43:43 AM UTC
+December 1, 2026 at 02:47:10 PM UTC
 
 
 ## Table of Contents
@@ -22,7 +22,7 @@ November 30, 2026 at 06:43:43 AM UTC
   - [License](#license)
   - [Star History](#star-history)
 
-## Papers (610)
+## Papers (612)
 - [IBM infosphere streams for scalable, real-time, intelligent transportation services](https://dl.acm.org/doi/10.1145/1807167.1807291)
 - [Data management challenges for computational transportation](https://dl.acm.org/doi/10.4108/ICST.MOBIQUITOUS2008.4014)
 - [35 years of excellence in computational methods for transportation science and technology](https://onlinelibrary.wiley.com/doi/10.1111/mice.12610)
@@ -633,6 +633,8 @@ November 30, 2026 at 06:43:43 AM UTC
 - [Cqlib: A High-Performance Software Stack for Quantum Computing](https://arxiv.org/abs/2611.29983)
 - [Native higher-order optimization with entropy quantum computing](https://arxiv.org/abs/2611.34429)
 - [TyxonQ: A Workflow Layer for Quantum Computing in Chemistry](https://arxiv.org/abs/2611.33883)
+- [Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application](https://arxiv.org/abs/2611.41716)
+- [Quantum Computing for RNA Secondary Structure Prediction: An Adaptive Layered CVaR-VQE Framework with Comprehensive Evaluation of Optimization Algorithms](https://arxiv.org/abs/2611.40637)
 
 
 ### Theorem
