@@ -7,7 +7,7 @@ A thoughtfully curated collection of exceptional libraries, projects, tutorials,
 Our repository is **automatically updated** with the latest **Quantum Computing-related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Quantum Computing-related.
 
 ## Last Updated
-December 8, 2026 at 10:06:44 AM UTC
+December 9, 2026 at 10:05:53 AM UTC
 
 
 ## Table of Contents
@@ -22,7 +22,7 @@ December 8, 2026 at 10:06:44 AM UTC
   - [License](#license)
   - [Star History](#star-history)
 
-## Papers (618)
+## Papers (620)
 - [IBM infosphere streams for scalable, real-time, intelligent transportation services](https://dl.acm.org/doi/10.1145/1807167.1807291)
 - [Data management challenges for computational transportation](https://dl.acm.org/doi/10.4108/ICST.MOBIQUITOUS2008.4014)
 - [35 years of excellence in computational methods for transportation science and technology](https://onlinelibrary.wiley.com/doi/10.1111/mice.12610)
@@ -641,6 +641,8 @@ December 8, 2026 at 10:06:44 AM UTC
 - [Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Facilities: An Efficiency Analysis and Cost Assessment](https://arxiv.org/abs/2612.04207)
 - [The Promise and Challenges of Quantum Computing Potential Energy Surfaces](https://arxiv.org/abs/2612.04798)
 - [Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing](https://arxiv.org/abs/2612.11609)
+- [Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms](https://arxiv.org/abs/2612.13110)
+- [Reinforcement Learning for Online Entanglement Scheduling in Distributed Quantum Computing](https://arxiv.org/abs/2612.12435)
 
 
 ### Theorem
