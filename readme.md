@@ -7,7 +7,7 @@ A thoughtfully curated collection of exceptional libraries, projects, tutorials,
 Our repository is **automatically updated** with the latest **Quantum Computing-related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Quantum Computing-related.
 
 ## Last Updated
-December 14, 2026 at 12:52:52 PM UTC
+December 15, 2026 at 06:43:23 PM UTC
 
 
 ## Table of Contents
@@ -22,7 +22,7 @@ December 14, 2026 at 12:52:52 PM UTC
   - [License](#license)
   - [Star History](#star-history)
 
-## Papers (623)
+## Papers (625)
 - [IBM infosphere streams for scalable, real-time, intelligent transportation services](https://dl.acm.org/doi/10.1145/1807167.1807291)
 - [Data management challenges for computational transportation](https://dl.acm.org/doi/10.4108/ICST.MOBIQUITOUS2008.4014)
 - [35 years of excellence in computational methods for transportation science and technology](https://onlinelibrary.wiley.com/doi/10.1111/mice.12610)
@@ -646,6 +646,8 @@ December 14, 2026 at 12:52:52 PM UTC
 - [A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times](https://arxiv.org/abs/2612.17131)
 - [Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery](https://arxiv.org/abs/2612.16840)
 - [Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness](https://arxiv.org/abs/2612.16533)
+- [From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing](https://arxiv.org/abs/2612.22642)
+- [A Gravitational Ceiling in Quantum Computing](https://arxiv.org/abs/2612.22014)
 
 
 ### Theorem
