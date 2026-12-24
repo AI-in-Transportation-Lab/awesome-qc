@@ -7,7 +7,7 @@ A thoughtfully curated collection of exceptional libraries, projects, tutorials,
 Our repository is **automatically updated** with the latest **Quantum Computing-related research papers from arXiv**, ensuring that users have access to the most up-to-date advancements in the field. Whether you're a researcher, developer, or enthusiast, this collection provides a centralized hub for everything Quantum Computing-related.
 
 ## Last Updated
-December 23, 2026 at 05:04:45 AM UTC
+December 24, 2026 at 05:11:55 AM UTC
 
 
 ## Table of Contents
@@ -22,7 +22,7 @@ December 23, 2026 at 05:04:45 AM UTC
   - [License](#license)
   - [Star History](#star-history)
 
-## Papers (634)
+## Papers (637)
 - [IBM infosphere streams for scalable, real-time, intelligent transportation services](https://dl.acm.org/doi/10.1145/1807167.1807291)
 - [Data management challenges for computational transportation](https://dl.acm.org/doi/10.4108/ICST.MOBIQUITOUS2008.4014)
 - [35 years of excellence in computational methods for transportation science and technology](https://onlinelibrary.wiley.com/doi/10.1111/mice.12610)
@@ -657,6 +657,9 @@ December 23, 2026 at 05:04:45 AM UTC
 - [Real-time adaptive nonlinear feedforward in a measurement-based optical quantum computing platform](https://arxiv.org/abs/2612.36463)
 - [Unitary designs in quantum computing: applications, constructions, and certification](https://arxiv.org/abs/2612.36322)
 - [Quantum Stochastic Processes with Kirkwood-Dirac Quasiprobabilities: Nonclassicality, Non-Markovianity, Simulation and Quantum Computing Advantage](https://arxiv.org/abs/2612.36313)
+- [DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing](https://arxiv.org/abs/2612.39405)
+- [MBQuIDE: An interactive editor for measurement-based quantum computing](https://arxiv.org/abs/2612.38815)
+- [End-to-end inverse design of 3D printed micro ion traps for quantum computing](https://arxiv.org/abs/2612.38476)
 
 
 ### Theorem
